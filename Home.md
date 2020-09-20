@@ -12,3 +12,6 @@ Material UI Pagination;<br>
 Material UI Progress;<br>
 [CSB](https://codesandbox.io/s/jzn5yv77p5?file=/index.js)<br>
 [MU](https://material-ui.com/components/progress/)<br>
+
+Debug Redux store;<br>
+[SO](https://stackoverflow.com/questions/34373462/while-debugging-can-i-have-access-to-the-redux-store-from-the-browser-console)<br>
