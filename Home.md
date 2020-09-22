@@ -15,3 +15,6 @@ Material UI Progress;<br>
 
 Debug Redux store;<br>
 [SO](https://stackoverflow.com/questions/34373462/while-debugging-can-i-have-access-to-the-redux-store-from-the-browser-console)<br>
+
+Loading & Error State Setup;<br>
+[SO](https://stackoverflow.com/questions/55633900/how-to-dispatch-an-redux-action-to-load-data-inside-useeffect-on-page-load/55634105)<br>
