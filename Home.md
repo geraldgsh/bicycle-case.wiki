@@ -18,3 +18,7 @@ Debug Redux store;<br>
 
 Loading & Error State Setup;<br>
 [SO](https://stackoverflow.com/questions/55633900/how-to-dispatch-an-redux-action-to-load-data-inside-useeffect-on-page-load/55634105)<br>
+
+Unit Testing;<br>
+[gh](https://github.com/vercel/next.js/issues/8145)<br>
+[Ez](https://enzymejs.github.io/enzyme/)<br>
