@@ -22,3 +22,4 @@ Loading & Error State Setup;<br>
 Unit Testing;<br>
 [gh](https://github.com/vercel/next.js/issues/8145)<br>
 [Ez](https://enzymejs.github.io/enzyme/)<br>
+[Hooks Test](https://stackoverflow.com/questions/56827300/how-to-test-a-component-using-react-redux-hooks)<br>
